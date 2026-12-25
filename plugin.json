@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeabysses",
   "name": "Thème Abysses",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#9af0ff",
       "third": "#b388ff",
       "lift": 1.6,
-      "about": "Fond marin : bleus profonds, lueurs bioluminescentes, cadres fins."
+      "about": "Fond marin : bleus profonds, lueurs bioluminescentes, cadres fins.",
+      "css": "abysses.css",
+      "taskbar": "abysses-barre.css"
     }
   ]
 }

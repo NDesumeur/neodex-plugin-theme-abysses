@@ -1,0 +1,3 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=abysses] body{--barF:linear-gradient(0deg,rgb(var(--d5)),rgb(var(--d12)))}
+[data-style=abysses] body::before{height:1px;background:var(--magenta);box-shadow:0 0 18px rgba(var(--mgr),.6)}
